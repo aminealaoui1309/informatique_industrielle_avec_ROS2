@@ -133,7 +133,7 @@ Ce que ça implique pour le projet
 
 - **Résolution** : au bout d'un bras de 80 mm (``l1`` et ``l4`` dans ``geometry.yaml``), un pas de 0,29° (environ 0,005 rad) correspond à un déplacement d'environ 0,4 mm. L'effet exact sur le stylo dépend de la position des bras (modèle direct).
 - **Plage** : le moteur couvre 300°, mais les bras ne peuvent pas tout parcourir. Les débattements utiles (``q1`` entre 30° et 170°, ``q4`` entre 10° et 150°) sont donnés dans la page :doc:`p50s02_mechanical_description`.
-- **Vitesse** : la simulation limite la vitesse des servos à 6,2 rad/s, la vitesse à vide de l'AX-12A.
+- **Vitesse** : la simulation limite la vitesse des servos à 6,0 rad/s (paramètre ``max_speed`` du simulateur, repris comme limite de vitesse des joints dans l'URDF), juste en dessous de la vitesse à vide de l'AX-12A, soit environ 6,2 rad/s.
 - **Identifiants** : les deux moteurs sont sur le même bus, ils doivent donc avoir des identifiants différents. Sortis d'usine, ils ont tous l'identifiant 1. Pour les modifier, on branche les moteurs un par un, sinon les deux répondent à la même requête.
 
 .. TODO (à confirmer sur le robot) : relever les identifiants et le débit configurés sur les deux moteurs (avec Dynamixel Wizard par exemple) et les ajouter ici.
