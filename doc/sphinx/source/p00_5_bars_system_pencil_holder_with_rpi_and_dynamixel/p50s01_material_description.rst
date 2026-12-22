@@ -131,12 +131,12 @@ Documentation : `e-Manual AX-12A <https://emanual.robotis.com/docs/en/dxl/ax/ax-
 Ce que ça implique pour le projet
 =================================
 
-- **Résolution** : avec le modèle direct, un pas de 0,29° sur un moteur déplace le stylo de 0,2 à 0,4 mm selon la position des bras. C'est suffisant pour dessiner.
+- **Résolution** : au bout d'un bras de 80 mm (``l1`` et ``l4`` dans ``geometry.yaml``), un pas de 0,29° (environ 0,005 rad) correspond à un déplacement d'environ 0,4 mm. L'effet exact sur le stylo dépend de la position des bras (modèle direct).
 - **Plage** : le moteur couvre 300°, mais les bras ne peuvent pas tout parcourir. Les débattements utiles (``q1`` entre 30° et 170°, ``q4`` entre 10° et 150°) sont donnés dans la page :doc:`p50s02_mechanical_description`.
 - **Vitesse** : la simulation limite la vitesse des servos à 6,2 rad/s, la vitesse à vide de l'AX-12A.
 - **Identifiants** : les deux moteurs sont sur le même bus, ils doivent donc avoir des identifiants différents. Sortis d'usine, ils ont tous l'identifiant 1. Pour les modifier, on branche les moteurs un par un, sinon les deux répondent à la même requête.
 
-.. TODO (à confirmer sur le robot) : relever les identifiants et le débit configurés sur les deux moteurs (avec Dynamixel Wizard par exemple) et les ajouter ici. Vérifier aussi l'ordre de grandeur de 0,2 à 0,4 mm avec les longueurs de barres de la page mécanique.
+.. TODO (à confirmer sur le robot) : relever les identifiants et le débit configurés sur les deux moteurs (avec Dynamixel Wizard par exemple) et les ajouter ici.
 
 *************************************
 Effecteur : le support stylo
@@ -208,11 +208,3 @@ Quelques comportements utiles à connaître :
 
 D'après le README du workspace ``five_bars_ws``, pour passer de la simulation au robot il suffit de remplacer la balise ``<hardware>`` de l'URDF par un pilote Dynamixel.
 La section suivante décrit la mise en œuvre sur la maquette.
-
-*************************************
-Mise en œuvre sur la maquette
-*************************************
-
-L'équipe a fait fonctionner la maquette : le robot a tracé un cercle avec le stylo.
-
-.. TODO (à compléter avec les coéquipiers) : pilotage utilisé (Raspberry Pi ou PC), pilote Dynamixel, port série, identifiants et débit des moteurs, tension d'alimentation ; commande de lancement ; paramètres du cercle (centre, rayon, durée) ; photo ou vidéo du tracé à ajouter dans ``resources/img`` ; limites ou problèmes rencontrés. ; commande de lancement ; paramètres du cercle (centre, rayon, durée) ; photo ou vidéo du tracé à ajouter dans ``resources/img`` ; limites ou problèmes rencontrés.
