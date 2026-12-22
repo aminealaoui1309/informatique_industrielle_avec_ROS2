@@ -206,7 +206,13 @@ Quelques comportements utiles à connaître :
 - par défaut, la commande n'est republiée que si elle change (paramètre ``publish_only_on_change``) ;
 - si aucun état n'arrive au bout de 10 s (paramètre ``state_timeout``), le plugin affiche un avertissement qui demande si le nœud ``five_bars_mujoco/sim_node`` est lancé.
 
-Le dépôt ne contient pas encore de pilote pour le robot réel.
-D'après le README du workspace ``five_bars_ws``, il suffira de remplacer la balise ``<hardware>`` de l'URDF par un pilote Dynamixel pour passer de la simulation au robot.
+D'après le README du workspace ``five_bars_ws``, pour passer de la simulation au robot il suffit de remplacer la balise ``<hardware>`` de l'URDF par un pilote Dynamixel.
+La section suivante décrit la mise en œuvre sur la maquette.
 
-.. TODO (à compléter) : quand le pilote du robot réel existera, indiquer son nom, le port série utilisé et les identifiants des moteurs.
+*************************************
+Mise en œuvre sur la maquette
+*************************************
+
+L'équipe a fait fonctionner la maquette : le robot a tracé un cercle avec le stylo.
+
+.. TODO (à compléter avec les coéquipiers) : pilotage utilisé (Raspberry Pi ou PC), pilote Dynamixel, port série, identifiants et débit des moteurs, tension d'alimentation ; commande de lancement ; paramètres du cercle (centre, rayon, durée) ; photo ou vidéo du tracé à ajouter dans ``resources/img`` ; limites ou problèmes rencontrés. ; commande de lancement ; paramètres du cercle (centre, rayon, durée) ; photo ou vidéo du tracé à ajouter dans ``resources/img`` ; limites ou problèmes rencontrés.
